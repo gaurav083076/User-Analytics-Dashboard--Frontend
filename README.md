@@ -4,8 +4,8 @@ React-based dashboard for visualizing user analytics data including session time
 
 ## Tech Stack
 
-- React 18
-- Vite 5
+- React
+- Vite
 
 ## Setup
 
